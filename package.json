@@ -1,0 +1,24 @@
+{
+  "name": "cloud-ai-planner",
+  "version": "1.0.0",
+  "description": "CLI tool that parses structured prompts (SC+SAMP) and outputs an execution plan",
+  "bin": {
+    "cloud-ai": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chokidar": "^3.6.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "@types/node": "^20.14.0"
+  }
+}
